@@ -8,6 +8,8 @@ Welcome to the FPGA-Companion wiki!
 | 1+4                                   |[CH334](https://www.wch-ic.com)|OK|OK|
 | [1+3](https://a.aliexpress.com/_EIidgjH)|HS8836A|OK|OK|
 | 1+4                                   |[FE1.1S](http://www.terminus-tech.com) |untested|OK|
+| [1+4](https://www.aukey.com/products/4-port-usb-c-hub)          |[GL3523](https://www.genesyslogic.com.) |OK|NOK|
+
 
 ## Proven USB Joysticks
 | Type | Comment|BL616 (M0S)|Pi Pico|
@@ -18,6 +20,7 @@ Welcome to the FPGA-Companion wiki!
 | Type | Comment|BL616 (M0S)|Pi Pico|
 |------|--------|-----------|-------|
 |XBOX 360 Clone DataFrog|USBID ?|OK|OK|
+|XBOX 360 Wireless Clone RH-360|USBID ?|OK|OK|
 |Logitech RumblePad 2 |USBID ?|OK|OK|
 |Logitech DualAction |USBID ?|OK|OK|
 
