@@ -1,7 +1,6 @@
 Welcome to the FPGA-Companion wiki!
 
-## Proven USB Hubs
-
+## Proven USB Hubs Circuits
 
 | Type | USB Hub IC|BL616 (M0S)|Pi Pico|
 |------|--------|-----------|-------|
@@ -10,6 +9,13 @@ Welcome to the FPGA-Companion wiki!
 | 1+4                                   |[FE1.1S](http://www.terminus-tech.com) |untested|OK|
 | [1+4](https://www.aukey.com/products/4-port-usb-c-hub)          |[GL3523](https://www.genesyslogic.com.tw/en/) |OK|NOK|
 
+## USB Hubs
+To Power USB Device like Keyboard etc. 
+
+## USB Hubs with Power Delivery pass-through
+To Power Tang Board + USB Devices like Keyboard etc.  
+[vention](https://www.vention.es/product.php?prod_id=194)  
+[off the shelf 1+3 Hub + selfmade PD](https://a.aliexpress.com/_EIidgjH) + USB-A (M) to USB-A cable (M) + USB-A Power Supply Adapter 2Amps   
 
 ## Proven USB Joysticks
 | Type | Comment|BL616 (M0S)|Pi Pico|
