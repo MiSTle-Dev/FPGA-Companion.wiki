@@ -8,7 +8,7 @@ Welcome to the FPGA-Companion wiki!
 | 1+4                                   |[CH334](https://www.wch-ic.com)|OK|OK|
 | [1+3](https://a.aliexpress.com/_EIidgjH)|HS8836A|OK|OK|
 | 1+4                                   |[FE1.1S](http://www.terminus-tech.com) |untested|OK|
-| [1+4](https://www.aukey.com/products/4-port-usb-c-hub)          |[GL3523](https://www.genesyslogic.com.) |OK|NOK|
+| [1+4](https://www.aukey.com/products/4-port-usb-c-hub)          |[GL3523](https://www.genesyslogic.com.tw/en/) |OK|NOK|
 
 
 ## Proven USB Joysticks
