@@ -13,9 +13,9 @@ TANG NANO 20k only for 3921 assembly <img width="590" height="241" alt="tn20k392
 
 TANG NANO 20k <img width="643" height="256" alt="tn20kupdate" src="https://github.com/user-attachments/assets/0091f902-f5b0-41a8-b0d1-0b49ded9e7dc" />
 
-Older CONSOLE 60k <img width="575" height="492" alt="boot_button" src="https://github.com/user-attachments/assets/e0dbdc71-7f2e-412f-bb27-60de27ce21eb" />
+Old CONSOLE <img width="575" height="492" alt="boot_button" src="https://github.com/user-attachments/assets/e0dbdc71-7f2e-412f-bb27-60de27ce21eb" />
 
-New CONSOLE 60k <img width="575" height="492" alt="console_new_boot" src="https://github.com/user-attachments/assets/0ce4905b-abd1-4a5b-ad87-ed0841b70015" />
+New CONSOLE 32001**C** <img width="575" height="492" alt="console_new_boot" src="https://github.com/user-attachments/assets/0ce4905b-abd1-4a5b-ad87-ed0841b70015" />
 
 3. Flash Process:
    - Refresh COM ports → Select Port/SN → **Download**
