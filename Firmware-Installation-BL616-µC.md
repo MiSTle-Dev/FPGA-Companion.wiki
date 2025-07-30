@@ -1,3 +1,7 @@
+**Programmer Toolset**  
+[BouffaloLabFlashCube Version 1.1 for ***_cfg.ini**](\.assets/bouffalo_flash_cube-1.1.zip)  
+[BouffaloLabDevCube Version 1.9 for single ***.bin**](https://dev.bouffalolab.com/media/upload/download/BouffaloLabDevCube-v1.9.0.zip)  
+
 1. Launch Flash Cube → **Browse** → Select:
    ```bash
    /flash_<board-model>.ini
@@ -8,8 +12,6 @@
    - Hold **BOOT / UPDATE** button → Connect USB → Release after connection
 
 M0S DOCK <img width="520" height="210" alt="m0s_dock_top" src="https://github.com/user-attachments/assets/ae0f7d54-7a82-4405-be7f-b13a316b231b" />
-
-TANG NANO 20k only for 3921 assembly <img width="590" height="241" alt="tn20k3921" src="https://github.com/user-attachments/assets/0264fbc9-35ab-4c79-8eca-5248f7856646" />
 
 TANG NANO 20k <img width="643" height="256" alt="tn20kupdate" src="https://github.com/user-attachments/assets/0091f902-f5b0-41a8-b0d1-0b49ded9e7dc" />
 

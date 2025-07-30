@@ -31,8 +31,11 @@ In case you see a new serial COM port everything is fine.
 Be aware that no new COM port appears in the device manager if you program ``FPGA-Companion`` as primary firmware as it simply lacks the FPGA programmer part. 
 
 # TN20k 3921 PCBA fused
-In ideal world you own a newer TN20k 3921 PCBA with eFuse. Just use the ``BLFlashCube 1.1`` application and program fpga_companion_NANO20K_cfg.ini and thats it.  
-A user reported that fpga_partner.bin had to be programmed at Addr 0x0 using BLFlashCube 1.9 once. After that all subsequent updates of ``fpga_companion_NANO20K_cfg.ini`` using ``BLFlashCube 1.1`` had been sucessful.
+
+<img width="590" height="241" alt="tn20k3921" src="https://github.com/user-attachments/assets/0264fbc9-35ab-4c79-8eca-5248f7856646" />
+
+In ideal world you own a newer TN20k 3921 PCBA that is fused. Just use the ``BouffaloLabFlashCube`` application and program fpga_companion_NANO20K_cfg.ini and thats it.  
+A user reported that fpga_partner.bin had to be programmed at Addr 0x0 using Bouffalo**LabDevCube** once. After that all subsequent updates of ``fpga_companion_NANO20K_cfg.ini`` using ``BouffaloLabFlashCube`` had been sucessful.
 
 # TN20k 3921 PCBA NOT fused
 Basically you do both ROM and FPGA bitstream programming with the TN20k factory firmware [friend_20k](https://github.com/harbaum/MiSTeryNano/tree/main/firmware/friend_20k) and then as last step overwrite with ``fpga_companion_NANO20K_unfused_cfg.ini``. You will instantly loose bitstream programming capability but have FPGA-Companion running. If you want to flash a new core then first [friend_20k](https://github.com/harbaum/MiSTeryNano/tree/main/firmware/friend_20k) need to programmed and after that you can start with programming a new core and maybe needed ROM. After that once again overwrite friend_20k with ``fpga_companion_NANO20K_unfused_cfg.ini`` to get fpga-companion again up and running.
