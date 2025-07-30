@@ -28,7 +28,16 @@ The only way is to try it out by programming the ``fpga_companion_NANO20K_cfg.in
 # Symptoms improper fw/hw combination
 In case the firmware signature does not match with the one from that bl616 accepts you will continue to see the device as ``USB Serial Device (COMxyz)`` (Linux ``Bouffalo CDC DEMO``) mode after a power cycle. Not even the ``UPDATE`` button have to be pressed and bl616 stays as long in that state till a proper matching firmware is loaded + power cycled.  
 In case you see a new ``USB Serial Port (COMxyz)`` (Linux ``FTDI USB Serial Device``) everything is fine and you are lucky owner of a fused PCBA.  
-Be aware that no new COM port appears in the device manager if you program ``FPGA-Companion`` as primary firmware as it simply lacks the FPGA programmer part. 
+
+In a nutshell all possible combinations:
+|programmed firmware|power cycle|bl616 in Device Manager|TN20k type|unbrick remedy|
+|--------------|-----|------------|-|-|
+|``fpga_companion_NANO20K_cfg.ini``|>|``USB Serial Device (COMxyz)``|unfused|friend_20k_cfg.ini|
+|``fpga_companion_NANO20K_cfg.ini``|>|``USB Serial Port (COMxyz)``|**fused**|not neededed|
+|``friend_20k_cfg.ini``|>|``USB Serial Device (COMxyz)``|**fused**|fpga_companion_NANO20K_cfg.ini|
+|``friend_20k_cfg.ini``|>|``USB Serial Port (COMxyz)``|unfused|not needed|
+|``fpga_companion_NANO20K_unfused_cfg.ini``|>|no new serial device/port|unfused|not needed|
+|``fpga_companion_NANO20K_unfused_cfg.ini``|>|``USB Serial Device (COMxyz)``|**fused**|fpga_companion_NANO20K_cfg.ini|
 
 # TN20k 3921 PCBA fused
 
