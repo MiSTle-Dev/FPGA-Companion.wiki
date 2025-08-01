@@ -9,9 +9,9 @@ Welcome to the FPGA-Companion wiki!
 | 1+4                       |[FE1.1S](http://www.terminus-tech.com) |OK|OK|
 | [1+4] (Aukey CB-C64)       |[GL3523](https://www.genesyslogic.com.tw/en/) |OK|NOK|
 | [1+4] (Ugreen CM480 15651) |[GL3590](https://www.genesyslogic.com.tw/en/) |OK|NOK|
-| [1+4]                      |[VL812](https://www.via.com.tw/en/) |[?](https://www.via-labs.com)|?|
-| [1+4]                     |[uPD720114](https://www.nec.com) |[OK](https://www.farnell.com/datasheets/5056.pdf)|?|
-| [1+7] (DHUB-H7) |[ISP1521BE](https://www.nxp.com) |[?](https://www.mouser.de/datasheet/2/302/ISP1521_4-1188008.pdf)|?|
+| [1+4]                      |[VL812](https://www.via-labs.com) |OK |?|
+| [1+4]                     |[uPD720114](https://www.nec.com) |OK|?|
+| [1+7] |[ISP1521BE](https://www.nxp.com) |NOK|?|
 | [1+4]                     |[GL850G](https://www.genesyslogic.com.tw/en/)|OK|?|
 
 ## USB Hubs
