@@ -1,4 +1,4 @@
-# MiSTle - FPGA Retro Framework
+# MiSTle - FPGA Retro Computing Framework
 
 MiSTle is a successor of the [MiST project](https://github.com/mist-devel).
 
