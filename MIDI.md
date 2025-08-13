@@ -1,5 +1,3 @@
-# MIDI
-
 MIDI was a popular musical interface standard in the home computer
 era and especially the Atari ST was famous for its built-in MIDI
 interface. Separate MIDI interfaces existed for virtually every
