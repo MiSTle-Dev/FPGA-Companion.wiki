@@ -4,10 +4,10 @@
 
 MiSTle is a successor of the [MiST project](https://github.com/mist-devel).
 
+Like MiST, the MiSTle project aims to make FPGA based retro computing simple and affordable. Unlike MiST, MiSTle tries to be hardware agnostic. MiST came with one dedicated hardware and most clones were just re-brandings of the very same hardware. MiSTle instead aims to be a framework allowing to choose between different FPGAs and MCUs to build from.
+
 ## A typical MiSTle setup
 ![Typical setup](.assets/mistle_main_photo.jpeg)
-
-Like MiST, the MiSTle project aims to make FPGA based retro computing simple and affordable. Unlike MiST, MiSTle tries to be hardware agnostic. MiST came with one dedicated hardware and most clones were just re-brandings of the very same hardware. MiSTle instead aims to be a framework allowing to choose between different FPGAs and MCUs to build from.
 
 A MiSTle setup usually conists of a FPGA and an MCU. The FPGA runs the retro
 core itself based a hardware description of the retro machine. Various
