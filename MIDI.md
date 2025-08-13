@@ -1,12 +1,12 @@
 # MIDI
 
 MIDI was a popular musical interface standard in the home computer
-area and especially the Atari ST was famous for its built-in MIDI
-interface. Seperate MIDI interfaces existed for virrually every
+era and especially the Atari ST was famous for its built-in MIDI
+interface. Separate MIDI interfaces existed for virtually every
 other computer of that time.
 
-Since MiSTle/MiSTeryNano started as a Atari ST recreation, a MIDI interface
-was added to the hardware. Most other cores adoped to this and MIDI is
+Since MiSTle/MiSTeryNano started as an Atari ST recreation, a MIDI interface
+was added to the hardware. Most other cores adopted to this, and MIDI is
 also supported by the NanoMig, the NanoMac and the C64Nano.
 
 Many games of that time also support external MIDI hardware. Especially
@@ -17,7 +17,7 @@ to an external MIDI synth like the
 ![MIDI](.assets/midi_m5.jpeg)
 
 The primary use for the MIDI interfaces is the connection to vintage
-music hardware which can be a little pricey nowadays. It's also
+music hardware, which can be a little pricey nowadays. It's also
 possible to use recent devices like the [M5 SAM 2695
 MIDI](https://docs.m5stack.com/en/unit/Unit-MIDI). This little device
 comes with physical MIDI connectors as well as a direct UART
